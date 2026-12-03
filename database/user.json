@@ -1,0 +1,91 @@
+{
+  "name": "JOHN",
+  "profession": "software engineer",
+  "age": "22",
+  "residence": "South Korea",
+  "address": "Gandong-gu, Seoul, South Korea",
+  "nationality": "Uzbekistan",
+  "freelance": "Available",
+  "languages": [
+    "Uzbek",
+    "English",
+    "Korean"
+  ],
+  "languages_level": [
+    {
+      "name": "Uzbek",
+      "level": 100
+    },
+    {
+      "name": "English",
+      "level": 90
+    },
+    {
+      "name": "Korean",
+      "level": 75
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js",
+    "Git",
+    "GitHub"
+  ],
+  
+  "extra_skills": [
+    "Network Administration",
+    "IT Infrastructure Management",
+    "Artificial Intelligence",
+    "Prompt Engineering",
+    "Large Language Models",
+    "Research Methodology",
+    "SPSS",
+    "SmartPLS",
+    "Structural Equation Modeling",
+    "Project Management",
+    "Technical Education",
+    "Problem-Based Learning"
+  ],
+  "work_place": [
+    "Samsung Electronics",
+    "Sejong University"
+  ],
+  "service_desc": [
+    "Web Development and Backend Programming",
+    "IT Education and Programming Training",
+    "Network Administration and IT Infrastructure",
+    "AI Integration and Automation",
+    "Technical Research and Data Analysis"
+  ],
+  
+  "about_me": "I am a student at Sejong University, majoring in Tourism and Hospitality. I have a strong passion for technology, research, and education. My goal is to bridge the gap between technology and practical applications, contributing to the advancement of IT solutions and knowledge sharing.",
+  "hero_title": "IT Specialist & PhD Researcher",
+  "hero_text": "IT specialist, educator and PhD researcher at Kookmin University. I connect technology, business and education to build practical solutions.",
+  "city": "Seoul",
+  "research_interests": [
+    "Artificial Intelligence",
+    "Economics",
+    "Digital Transformation",
+    "Information Systems",
+    "Cyber Security"
+  ],
+  "certifications": [],
+  "famous_words": [
+    "Technology is most powerful when it connects knowledge with real-world solutions.",
+    "Learning never stops. Every new skill opens another door.",
+    "The future belongs to those who understand both technology and people."
+  ],
+  "famous_name": [
+    "Steve Jobs",
+    "Alan Turing",
+    "Elon Musk"
+  ],
+  "social_media": {
+    "github": "John",
+    "linkedin": "",
+    "telegram": "john_uzb",
+    "website": "John.com"
+  }
+}
